@@ -1,0 +1,6 @@
+{
+  "name": "TrackCommerce Pro",
+  "description": "Enterprise-ready WooCommerce ecommerce tracking plugin source generator and interactive simulator for GTM, GA4, and Meta Pixel & CAPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

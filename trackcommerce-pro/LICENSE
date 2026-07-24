@@ -1,0 +1,82 @@
+==============================================================================
+TrackCommerce Pro - License and Legal Agreement
+==============================================================================
+
+This document contains:
+1. License Agreement (Apache License 2.0)
+2. Commercial EULA (End User License Agreement) Placeholder
+3. Privacy Notice & GDPR Compliance Statement
+4. Third-Party Notices
+
+------------------------------------------------------------------------------
+1. LICENSE AGREEMENT (Apache License 2.0)
+------------------------------------------------------------------------------
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+------------------------------------------------------------------------------
+2. END USER LICENSE AGREEMENT (EULA) - PLACEHOLDER
+------------------------------------------------------------------------------
+
+IMPORTANT: PLEASE READ THIS END USER LICENSE AGREEMENT ("EULA") CAREFULLY.
+BY INSTALLING, COPYING, OR USING THIS SOFTWARE, YOU AGREE TO BE BOUND BY THE
+TERMS OF THIS AGREEMENT.
+
+- **Grant of License**: This software is licensed on a per-site or agency
+  portfolio subscription model. A single license key covers usage according to
+  the purchased tier (Single Site, Multi-Site, or Agency Portfolio).
+- **Prohibitions**: You may not reverse engineer, decompile, redistribute,
+  or sublicense the premium proprietary portions of this plugin without
+  explicit prior written permission from TrackCommerce Pro.
+- **Warranty Disclaimer**: THIS SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY
+  OF ANY KIND. TRACKCOMMERCE PRO MAKES NO WARRANTIES, EXPRESS OR IMPLIED, AS TO
+  THE PERFORMANCE, RELIABILITY, OR SUITABILITY OF THE SOFTWARE FOR YOUR
+  PARTICULAR BUSINESS GOAL.
+- **Limitation of Liability**: TRACKCOMMERCE PRO SHALL NOT BE LIABLE FOR ANY
+  CONSEQUENTIAL, INDIRECT, OR SPECIAL DAMAGES RESULTING FROM THE USE OR
+  INABILITY TO USE THIS SOFTWARE, INCLUDING BUT NOT LIMITED TO LOST AD REVENUE,
+  MISSED CONVERSION ATTRIBUTIONS, OR DATA CONFLICTS.
+
+------------------------------------------------------------------------------
+3. PRIVACY NOTICE & GDPR COMPLIANCE STATEMENT
+------------------------------------------------------------------------------
+
+TrackCommerce Pro provides server-side and browser-side tracking pipelines
+to bridge WooCommerce with third-party networks (Google, Meta, etc.). 
+
+- **Data Minimization & Hashing**: When dispatching customer-identifying
+  parameters (email, phone number, physical address) to the Meta Conversions
+  API (CAPI), the plugin automatically applies cryptographically secure,
+  one-way SHA-256 hashing. Raw customer data is never transmitted over the
+  wire.
+- **Consent Compliance**: This plugin features full Google Consent Mode v2
+  integration. When active, tracking tags and server-side pipelines respect
+  the default or customized consent states (`granted` vs `denied`) of the
+  end-user.
+- **Data Deletion on Uninstall**: TrackCommerce Pro implements an automatic
+  uninstallation routine (`uninstall.php`) that removes all tracking settings,
+  transients, error reports, and local debugging logs from the WordPress
+  database upon deletion. No historical customer transactions are retained by
+  the plugin.
+
+------------------------------------------------------------------------------
+4. THIRD-PARTY NOTICES
+------------------------------------------------------------------------------
+
+This plugin interacts with the following third-party APIs and libraries:
+- **Google Tag Manager & Google Analytics**: The integration utilizes the standard
+  Google-developed `gtag.js` tracking libraries and Measurement Protocol APIs.
+- **Meta Conversions API**: The server-to-server integration utilizes the official
+  Meta Graph API endpoints.
+- **Lucide Icons**: Licensed under the MIT License. Used in the React UI layer.
+- **Tailwind CSS**: Licensed under the MIT License. Used for styling the admin panel.
